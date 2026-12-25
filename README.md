@@ -1,4 +1,4 @@
-# NLP Literature Screening Agent
+# Literature Screening Agent
 
 Aplikasi web untuk membantu penyaringan awal paper berdasarkan relevansinya dengan topik penelitian. Pengguna dapat memasukkan judul dan abstrak secara manual atau mengunggah PDF; backend membandingkan teks paper dengan topik menggunakan model Cross-Encoder.
 
