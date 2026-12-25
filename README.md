@@ -164,5 +164,3 @@ Kedua endpoint mengembalikan bentuk respons yang sama:
 
 - Skor model mengukur relevansi pasangan teks dan topik; hasilnya tidak menjamin kualitas, kelayakan metodologi, atau validitas ilmiah paper.
 - Pemeriksaan PDF terbatas pada satu halaman pertama dan tidak melakukan OCR atau membaca metadata bibliografi.
-- Backend mengaktifkan CORS untuk semua origin, method, dan header demi kemudahan pengembangan. Batasi origin dan tambahkan autentikasi serta kontrol unggahan sebelum mengekspos layanan ke jaringan publik.
-- Backend belum menyediakan autentikasi, penyimpanan riwayat screening, atau database.
