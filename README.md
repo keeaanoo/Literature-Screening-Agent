@@ -4,7 +4,7 @@ Aplikasi web untuk membantu penyaringan awal paper berdasarkan relevansinya deng
 
 > Hasil screening adalah petunjuk awal, bukan pengganti pembacaan paper atau evaluasi akademik.
 
-Untuk penjelasan lebih mendalam tentang Cross-Encoder, sigmoid, skor, dan batasan model, baca [Panduan Cara Kerja Model](docs/panduan-cara-kerja-model.md).
+Untuk penjelasan lebih mendalam tentang Cross-Encoder, sigmoid, skor, dan batasan model, baca [Panduan Cara Kerja Model](docs/cara-kerja-model.md).
 
 ## Fitur
 
