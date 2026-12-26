@@ -1,4 +1,4 @@
-# Cara Kerja Model Screening
+# Cara Kerja Model 
 
 Dokumen ini menjelaskan apa yang terjadi saat aplikasi membandingkan topik penelitian dengan sebuah paper.
 
