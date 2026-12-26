@@ -1,8 +1,6 @@
-# Panduan Pribadi: Cara Kerja Model Screening
+# Cara Kerja Model Screening
 
-Dokumen ini menjelaskan apa yang terjadi saat aplikasi membandingkan topik penelitian dengan sebuah paper. Fokusnya pada model dan alur backend, bukan tutorial machine learning umum.
-
-## Ringkasan singkat
+Dokumen ini menjelaskan apa yang terjadi saat aplikasi membandingkan topik penelitian dengan sebuah paper.
 
 Aplikasi menggunakan **Cross-Encoder** yang sudah dilatih sebelumnya, yaitu `cross-encoder/ms-marco-MiniLM-L-6-v2`.
 
